@@ -1,0 +1,233 @@
+"use client";
+
+import { useState, useCallback, useEffect } from "react";
+
+const MILESTONES = [
+  { label: "Meta 100K Sats", sats: 100_000 },
+  { label: "Meta 1M Sats (0.01 BTC)", sats: 1_000_000 },
+  { label: "Meta 10M Sats (0.1 BTC)", sats: 10_000_000 },
+  { label: "Meta 21M Sats (0.21 BTC)", sats: 21_000_000 },
+  { label: "Meta 50M Sats (0.5 BTC)", sats: 50_000_000 },
+  { label: "1 Full Bitcoin (100M Sats)", sats: 100_000_000 },
+  { label: "2.1 BTC (1% of 21M supply)", sats: 210_000_000 },
+];
+
+const FREQ_DAYS: Record<string, number> = {
+  daily: 1, weekly: 7, biweekly: 14, monthly: 30,
+};
+
+export default function SatsGoalPage() {
+  const [btcPrice, setBtcPrice] = useState(94000);
+  const [buyAmount, setBuyAmount] = useState("50");
+  const [frequency, setFrequency] = useState("weekly");
+  const [goalSats, setGoalSats] = useState(100_000_000);
+  const [currentSats, setCurrentSats] = useState("0");
+  const [loading, setLoading] = useState(false);
+
+  const fetchPrice = useCallback(async () => {
+    setLoading(true);
+    try {
+      const res = await fetch("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd");
+      const json = await res.json();
+      setBtcPrice(json.bitcoin.usd);
+    } catch { /* fallback */ }
+    setLoading(false);
+  }, []);
+
+  useEffect(() => { fetchPrice(); }, [fetchPrice]);
+
+  const amount = parseFloat(buyAmount) || 0;
+  const daysPerPeriod = FREQ_DAYS[frequency] || 7;
+  const satsPerDollar = 100_000_000 / btcPrice;
+  const satsPerPurchase = amount * satsPerDollar;
+  const satsPerDay = satsPerPurchase / daysPerPeriod;
+
+  const alreadyHave = parseInt(currentSats) || 0;
+  const remaining = Math.max(0, goalSats - alreadyHave);
+  const daysToGoal = satsPerDay > 0 ? remaining / satsPerDay : Infinity;
+  const purchasesToGoal = satsPerPurchase > 0 ? remaining / satsPerPurchase : Infinity;
+  const totalSpend = (purchasesToGoal * amount);
+  const goalDate = new Date(Date.now() + daysToGoal * 86400000);
+
+  const progressPct = goalSats > 0 ? Math.min(100, (alreadyHave / goalSats) * 100) : 0;
+
+  const fmt = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 0 });
+
+  return (
+    <div className="min-h-screen" style={{ background: "var(--background)" }}>
+      <div className="max-w-4xl mx-auto px-4 py-8">
+        <div className="mb-6 flex justify-center">
+          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Reklama</div>
+        </div>
+
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚡ Bitcoin Sats Stack Goal Calculator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>How long until you own 1 full Bitcoin? Oblicz your sats stacking timeline based on your regular buying schedule. Free, no sign-up.</p>
+
+        <div className="grid md:grid-cols-2 gap-6 mb-6">
+          {/* Inputs */}
+          <div className="rounded-xl p-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
+            <h2 className="font-semibold mb-4" style={{ color: "var(--foreground)" }}>Your Stacking Plan</h2>
+            <div className="space-y-4">
+              {/* BTC price */}
+              <div className="flex items-center justify-between p-3 rounded-lg" style={{ background: "rgba(247,147,26,0.08)", border: "1px solid rgba(247,147,26,0.3)" }}>
+                <span className="text-sm" style={{ color: "var(--muted)" }}>Aktualna cena BTC</span>
+                <div className="flex items-center gap-2">
+                  <span className="font-mono font-bold" style={{ color: "var(--accent)" }}>${fmt(btcPrice)}</span>
+                  <button onClick={fetchPrice} className="text-xs" style={{ color: "var(--accent)" }}>{loading ? "..." : "↻"}</button>
+                </div>
+              </div>
+
+              {/* Buy amount */}
+              <div>
+                <label className="block text-sm mb-1" style={{ color: "var(--muted)" }}>How much you buy each time (USD)</label>
+                <div className="flex items-center gap-2 rounded-lg px-3 py-2" style={{ background: "var(--background)", border: "1px solid var(--card-border)" }}>
+                  <span style={{ color: "var(--accent)" }}>$</span>
+                  <input type="number" value={buyAmount} onChange={e => setBuyAmount(e.target.value)} className="flex-1 bg-transparent outline-none font-mono text-lg" style={{ color: "var(--foreground)" }} />
+                </div>
+                <div className="flex gap-2 mt-2">
+                  {[10, 25, 50, 100, 250, 500].map(v => (
+                    <button key={v} onClick={() => setBuyAmount(String(v))} className="text-xs px-2 py-1 rounded" style={{ background: amount === v ? "var(--accent)" : "var(--card)", color: amount === v ? "#000" : "var(--muted)", border: "1px solid var(--card-border)" }}>
+                      ${v}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Frequency */}
+              <div>
+                <label className="block text-sm mb-2" style={{ color: "var(--muted)" }}>Frequency</label>
+                <div className="grid grid-cols-2 gap-2">
+                  {Object.keys(FREQ_DAYS).map(f => (
+                    <button key={f} onClick={() => setFrequency(f)} className="py-2 rounded-lg text-sm capitalize" style={{ background: frequency === f ? "var(--accent)" : "var(--card)", color: frequency === f ? "#000" : "var(--foreground)", border: "1px solid var(--card-border)" }}>
+                      {f}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* Sats already have */}
+              <div>
+                <label className="block text-sm mb-1" style={{ color: "var(--muted)" }}>Sats you already have (optional)</label>
+                <div className="flex items-center gap-2 rounded-lg px-3 py-2" style={{ background: "var(--background)", border: "1px solid var(--card-border)" }}>
+                  <span style={{ color: "var(--accent)" }}>⚡</span>
+                  <input type="number" value={currentSats} onChange={e => setCurrentSats(e.target.value)} placeholder="0" className="flex-1 bg-transparent outline-none font-mono" style={{ color: "var(--foreground)" }} />
+                </div>
+              </div>
+
+              {/* Goal selector */}
+              <div>
+                <label className="block text-sm mb-2" style={{ color: "var(--muted)" }}>Goal</label>
+                <div className="space-y-1">
+                  {MILESTONES.map(m => (
+                    <button key={m.sats} onClick={() => setGoalSats(m.sats)} className="w-full text-left px-3 py-2 rounded-lg text-sm flex justify-between" style={{ background: goalSats === m.sats ? "rgba(247,147,26,0.15)" : "var(--background)", border: `1px solid ${goalSats === m.sats ? "var(--accent)" : "var(--card-border)"}`, color: "var(--foreground)" }}>
+                      <span>⚡ {m.label}</span>
+                      <span className="text-xs" style={{ color: "var(--muted)" }}>${(m.sats / 100_000_000 * btcPrice).toLocaleString("en-US", { maximumFractionDigits: 0 })}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Results */}
+          <div className="space-y-4">
+            {/* Progress */}
+            <div className="rounded-xl p-5" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
+              <div className="flex justify-between text-sm mb-2">
+                <span style={{ color: "var(--muted)" }}>Progress to goal</span>
+                <span className="font-bold" style={{ color: "var(--accent)" }}>{progressPct.toFixed(1)}%</span>
+              </div>
+              <div className="h-3 rounded-full overflow-hidden" style={{ background: "var(--background)" }}>
+                <div className="h-full rounded-full" style={{ width: `${progressPct}%`, background: "linear-gradient(90deg, var(--accent), #ffcc44)" }} />
+              </div>
+              <div className="flex justify-between text-xs mt-1" style={{ color: "var(--muted)" }}>
+                <span>⚡ {fmt(alreadyHave)} sats</span>
+                <span>Goal: ⚡ {fmt(goalSats)} sats</span>
+              </div>
+            </div>
+
+            {/* Goal date */}
+            <div className="rounded-xl p-5 text-center" style={{ background: "rgba(247,147,26,0.08)", border: "2px solid var(--accent)" }}>
+              <div className="text-xs uppercase tracking-widest mb-2" style={{ color: "var(--muted)" }}>You&apos;ll reach your goal by</div>
+              <div className="text-3xl font-bold" style={{ color: "var(--accent)" }}>
+                {daysToGoal === Infinity ? "∞" : daysToGoal <= 0 ? "🎉 Already there!" : goalDate.toLocaleDateString("en-US", { month: "long", year: "numeric" })}
+              </div>
+              <div className="text-sm mt-1" style={{ color: "var(--muted)" }}>
+                {daysToGoal === Infinity ? "Enter your buying amount" :
+                 daysToGoal <= 0 ? "You've already hit your goal!" :
+                 `in ~${daysToGoal < 365 ? `${Math.ceil(daysToGoal)} days` : `${(daysToGoal / 365).toFixed(1)} years`}`}
+              </div>
+            </div>
+
+            {/* Stats */}
+            <div className="rounded-xl p-4" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
+              <div className="space-y-2 text-sm">
+                {[
+                  { label: "Sats per purchase", value: `⚡ ${fmt(satsPerPurchase)}` },
+                  { label: "Sats per day", value: `⚡ ${fmt(satsPerDay)}` },
+                  { label: "Sats needed", value: `⚡ ${fmt(remaining)}` },
+                  { label: "Purchases needed", value: purchasesToGoal === Infinity ? "—" : `${Math.ceil(purchasesToGoal)}` },
+                  { label: "Total USD spend", value: totalSpend === Infinity ? "—" : `$${fmt(totalSpend)}` },
+                  { label: "Sats per $1", value: `⚡ ${satsPerDollar.toFixed(0)}` },
+                ].map(({ label, value }) => (
+                  <div key={label} className="flex justify-between py-1.5 border-b" style={{ borderColor: "var(--card-border)" }}>
+                    <span style={{ color: "var(--muted)" }}>{label}</span>
+                    <span className="font-mono font-semibold" style={{ color: "var(--accent)" }}>{value}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Milestones table */}
+        <div className="rounded-xl overflow-hidden mb-6" style={{ border: "1px solid var(--card-border)" }}>
+          <div className="px-4 py-3" style={{ background: "var(--card)" }}>
+            <h2 className="font-semibold" style={{ color: "var(--foreground)" }}>All Milestones — buying ${amount} {frequency}</h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead>
+                <tr style={{ background: "var(--background)", borderBottom: "1px solid var(--card-border)" }}>
+                  <th className="px-4 py-2 text-left" style={{ color: "var(--muted)" }}>Milestone</th>
+                  <th className="px-4 py-2 text-right" style={{ color: "var(--muted)" }}>USD Value</th>
+                  <th className="px-4 py-2 text-right" style={{ color: "var(--muted)" }}>Time to Reach</th>
+                  <th className="px-4 py-2 text-right" style={{ color: "var(--muted)" }}>Total Spend</th>
+                </tr>
+              </thead>
+              <tbody>
+                {MILESTONES.map((m, i) => {
+                  const rem = Math.max(0, m.sats - alreadyHave);
+                  const days = satsPerDay > 0 ? rem / satsPerDay : Infinity;
+                  const spend = satsPerPurchase > 0 ? Math.ceil(rem / satsPerPurchase) * amount : Infinity;
+                  const reached = alreadyHave >= m.sats;
+                  return (
+                    <tr key={m.sats} style={{ background: i % 2 === 0 ? "var(--background)" : "var(--card)", borderBottom: "1px solid var(--card-border)" }}>
+                      <td className="px-4 py-2">
+                        <span style={{ color: reached ? "var(--success)" : m.sats === goalSats ? "var(--accent)" : "var(--foreground)" }}>
+                          {reached ? "✅ " : ""}⚡ {m.label}
+                        </span>
+                      </td>
+                      <td className="px-4 py-2 text-right font-mono" style={{ color: "var(--muted)" }}>${fmt(m.sats / 100_000_000 * btcPrice)}</td>
+                      <td className="px-4 py-2 text-right font-mono" style={{ color: reached ? "var(--success)" : "var(--foreground)" }}>
+                        {reached ? "Done! 🎉" : days === Infinity ? "—" : days < 365 ? `${Math.ceil(days)} days` : `${(days / 365).toFixed(1)} yrs`}
+                      </td>
+                      <td className="px-4 py-2 text-right font-mono" style={{ color: "var(--muted)" }}>
+                        {reached ? "—" : spend === Infinity ? "—" : `$${fmt(spend)}`}
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div className="mb-6 flex justify-center">
+          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Reklama
+</div>
+</div>
+</div>
+</div>
+  );
+}
