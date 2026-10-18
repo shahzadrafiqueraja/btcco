@@ -53,9 +53,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏔️ ビットコイン史上最高値（ATH）下落率計算機</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>過去最高値（ATH）からの下落率（ドローダウン）と、新高値更新までに必要な回復上昇率を算出。</p>
 
@@ -162,11 +159,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク
-</div>
-</div>
 </div>
 </div>
   );

@@ -58,9 +58,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🌈 비트코인 레인보우 차트 (Rainbow Chart)</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>장기 로그 회귀 모델을 기반으로 비트코인의 역사적 과열·버블 구간과 최적의 저가 매집 구간을 시각화 분석.</p>
 
@@ -130,11 +127,6 @@ export default function ToolClient() {
             </div>
           </>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크
-</div>
-</div>
 </div>
 </div>
   );

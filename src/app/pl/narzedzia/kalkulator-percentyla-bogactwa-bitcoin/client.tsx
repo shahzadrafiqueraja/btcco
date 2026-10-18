@@ -40,9 +40,6 @@ export default function WealthPercentilePage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Top Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Reklama</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏆 Calculadora de Percentil de Riqueza en Bitcoin</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Find out how rare your Bitcoin holdings are. See where you rank among all global Bitcoin holders — and how close you are to the next tier.</p>
@@ -154,9 +151,6 @@ export default function WealthPercentilePage() {
         </div>
 
         {/* Bottom Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Reklama</div>
-        </div>
 
         {/* Fun facts */}
         <div className="grid md:grid-cols-3 gap-4 mb-6">

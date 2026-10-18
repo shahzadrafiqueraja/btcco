@@ -54,10 +54,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⏰ 比特币减半倒计时</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>2028年第5次比特币减半实时倒计时、当前区块高度及区块奖励下调(3.125降至1.5625 BTC)全景监控。</p>
@@ -137,12 +133,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

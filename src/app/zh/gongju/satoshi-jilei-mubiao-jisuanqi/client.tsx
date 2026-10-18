@@ -56,9 +56,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 聪(Satoshi)积累目标规划计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>规划积累100万聪、1000万聪或1个完整比特币(1 BTC)所需的定投周期、每期金额与时间表。</p>
@@ -222,11 +219,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

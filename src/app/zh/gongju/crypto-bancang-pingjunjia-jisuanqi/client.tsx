@@ -63,9 +63,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 加密货币补仓拉低均价计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>在震荡或下跌行情中分批补仓加仓，精确计算最新持仓综合成本价以及解套回本平衡点。</p>
@@ -244,10 +241,6 @@ export default function ToolClient() {
             </div>
           </div>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>加密货币补仓均价计算器 — 精准持仓成本与保本价</h2>

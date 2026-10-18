@@ -53,10 +53,6 @@ export default function SatoshiConverterPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-3xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Реклама</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>₿ Конвертер Сатоші в Гривні</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Миттєвий конвертер Сатоші в Гривні (UAH), Долари (USD) та Bitcoin (BTC) з курсами у реальному часі.</p>
@@ -140,12 +136,6 @@ export default function SatoshiConverterPage() {
             );
           })}
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Реклама
-</div>
-</div>
 </div>
 </div>
   );

@@ -55,9 +55,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📊 비트코인 CAGR(연평균 복리 성장률) 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>보유 기간별 비트코인의 연평균 복리 성장률(CAGR)을 산출하고 금(Gold), S&P 500 지수와 비교 분석.</p>

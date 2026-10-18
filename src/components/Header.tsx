@@ -2822,8 +2822,16 @@ export default function Header() {
 
   const homeHref = isAr ? "/ar" : isZh ? "/zh" : isKo ? "/ko" : isJa ? "/ja" : isVi ? "/vi" : isUk ? "/uk" : isRu ? "/ru" : isId ? "/id" : isRo ? "/ro" : isSv ? "/sv" : isTr ? "/tr" : isPl ? "/pl" : isNl ? "/nl" : isIt ? "/it" : isPt ? "/pt" : isFr ? "/fr" : isDe ? "/de" : isEs ? "/es" : "/";
   const toolsHref = isAr ? "/ar/adawat" : isZh ? "/zh/gongju" : isKo ? "/ko/dogu" : isJa ? "/ja/tsuru" : isVi ? "/vi/cong-cu" : isUk ? "/uk/instrumenty" : isRu ? "/ru/instrumenty" : isId ? "/id/alat" : isRo ? "/ro/instrumente" : isSv ? "/sv/verktyg" : isTr ? "/tr/araclar" : isPl ? "/pl/narzedzia" : isNl ? "/nl/tools" : isIt ? "/it/strumenti" : isPt ? "/pt/ferramentas" : isFr ? "/fr/outils" : isDe ? "/de/werkzeuge" : isEs ? "/es/herramientas" : "/tools";
+  const guidesHref = "/guides";
+  const aboutHref = isEs ? "/es/sobre-nosotros" : isDe ? "/de/ueber-uns" : isFr ? "/fr/a-propos" : isPt ? "/pt/sobre-nos" : isIt ? "/it/chi-siamo" : isNl ? "/nl/over-ons" : isPl ? "/pl/o-nas" : isTr ? "/tr/hakkimizda" : isSv ? "/sv/om-oss" : isRo ? "/ro/despre-noi" : isId ? "/id/tentang-kami" : isRu ? "/ru/o-nas" : isUk ? "/uk/pro-nas" : isVi ? "/vi/ve-chung-toi" : isJa ? "/ja/watashitachi-ni-tsuite" : isKo ? "/ko/hoesa-sogae" : isZh ? "/zh/guanyu-women" : isAr ? "/ar/man-nahnu" : "/about";
+  const contactHref = "/contact";
+
   const homeLabel = isAr ? "الرئيسية" : isZh ? "首页" : isKo ? "홈" : isJa ? "ホーム" : isRu ? "Главная" : isId ? "Beranda" : isRo ? "Acasă" : isSv ? "Hem" : isTr ? "Ana Sayfa" : isPl ? "Strona główna" : isNl ? "Home" : isIt ? "Home" : isPt ? "Início" : isFr ? "Accueil" : isDe ? "Startseite" : isEs ? "Inicio" : "Home";
   const toolsLabel = isAr ? "دليل الأدوات" : isZh ? "工具库" : isKo ? "도구 목록" : isJa ? "ツール" : isVi ? "Công cụ" : isUk ? "Інструменти" : isRu ? "Инструменты" : isId ? "Alat" : isRo ? "Instrumente" : isSv ? "Verktyg" : isTr ? "Araçlar" : isPl ? "Narzędzia" : isNl ? "Tools" : isIt ? "Strumenti" : isPt ? "Ferramentas" : isFr ? "Outils" : isDe ? "Werkzeuge" : isEs ? "Herramientas" : "Tools";
+  const guidesLabel = isAr ? "أدلة" : isZh ? "指南" : isKo ? "가이드" : isJa ? "ガイド" : isVi ? "Hướng dẫn" : isUk ? "Посібники" : isRu ? "Руководства" : isId ? "Panduan" : isRo ? "Ghiduri" : isSv ? "Guider" : isTr ? "Rehberler" : isPl ? "Przewodniki" : isNl ? "Gidsen" : isIt ? "Guide" : isPt ? "Guias" : isFr ? "Guides" : isDe ? "Leitfäden" : isEs ? "Guías" : "Guides";
+  const aboutLabel = isAr ? "من نحن" : isZh ? "关于我们" : isKo ? "소개" : isJa ? "会社概要" : isVi ? "Về chúng tôi" : isUk ? "Про нас" : isRu ? "О нас" : isId ? "Tentang Kami" : isRo ? "Despre noi" : isSv ? "Om oss" : isTr ? "Hakkımızda" : isPl ? "O nas" : isNl ? "Over ons" : isIt ? "Chi siamo" : isPt ? "Sobre nós" : isFr ? "À propos" : isDe ? "Über uns" : isEs ? "Sobre Nosotros" : "About";
+  const contactLabel = isAr ? "اتصل بنا" : isZh ? "联系我们" : isKo ? "문의하기" : isJa ? "お問い合わせ" : isVi ? "Liên hệ" : isUk ? "Контакти" : isRu ? "Контакты" : isId ? "Kontak" : isRo ? "Contact" : isSv ? "Kontakt" : isTr ? "İletişim" : isPl ? "Kontakt" : isNl ? "Contact" : isIt ? "Contatti" : isPt ? "Contato" : isFr ? "Contact" : isDe ? "Kontakt" : isEs ? "Contacto" : "Contact";
+
   const langLabel = isAr ? "🇦🇪 AR" : isZh ? "🇨🇳 ZH" : isKo ? "🇰🇷 KO" : isJa ? "🇯🇵 JA" : isVi ? "🇻🇳 VI" : isUk ? "🇺🇦 UK" : isRu ? "🇷🇺 RU" : isId ? "🇮🇩 ID" : isRo ? "🇷🇴 RO" : isSv ? "🇸🇪 SV" : isTr ? "🇹🇷 TR" : isPl ? "🇵🇱 PL" : isNl ? "🇳🇱 NL" : isIt ? "🇮🇹 IT" : isPt ? "🇧🇷 PT" : isFr ? "🇫🇷 FR" : isDe ? "🇩🇪 DE" : isEs ? "🇪🇸 ES" : "🇺🇸 EN";
   const ALL_LANGUAGES = [
     { code: "en", label: "EN", name: "English", flag: "🇺🇸", url: enUrl, active: !isEs && !isDe && !isFr && !isPt && !isIt && !isNl && !isPl && !isTr && !isSv && !isRo && !isId && !isRu && !isUk && !isVi && !isJa && !isKo && !isZh && !isAr },
@@ -2872,6 +2880,24 @@ export default function Header() {
             className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
           >
             {toolsLabel}
+          </Link>
+          <Link
+            href={guidesHref}
+            className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+          >
+            {guidesLabel}
+          </Link>
+          <Link
+            href={aboutHref}
+            className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+          >
+            {aboutLabel}
+          </Link>
+          <Link
+            href={contactHref}
+            className="text-sm text-[var(--muted)] transition-colors hover:text-[var(--foreground)]"
+          >
+            {contactLabel}
           </Link>
         </div>
 
@@ -2938,6 +2964,27 @@ export default function Header() {
               className="text-sm font-medium text-[var(--foreground)]"
             >
               {toolsLabel}
+            </Link>
+            <Link
+              href={guidesHref}
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-medium text-[var(--foreground)]"
+            >
+              {guidesLabel}
+            </Link>
+            <Link
+              href={aboutHref}
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-medium text-[var(--foreground)]"
+            >
+              {aboutLabel}
+            </Link>
+            <Link
+              href={contactHref}
+              onClick={() => setMobileOpen(false)}
+              className="text-sm font-medium text-[var(--foreground)]"
+            >
+              {contactLabel}
             </Link>
 
             {/* Mobile language switcher */}

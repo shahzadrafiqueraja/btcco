@@ -55,9 +55,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📊 比特币CAGR复合年化增长率计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>计算不同持有周期内比特币的复合年化增长率(CAGR)，并与黄金、标普500等传统资产收益深度对比。</p>

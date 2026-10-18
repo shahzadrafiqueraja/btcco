@@ -53,9 +53,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏔️ 비트코인 역대 최고가(ATH) 대비 하락률 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>사상 최고치(ATH) 대비 현재 하락률(MDD)과 전고점 회복을 위해 필요한 상승률을 계산.</p>
 
@@ -162,11 +159,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크
-</div>
-</div>
 </div>
 </div>
   );

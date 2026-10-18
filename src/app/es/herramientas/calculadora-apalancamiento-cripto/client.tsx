@@ -44,9 +44,6 @@ export default function LeveragePnLPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicidad</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚡ Calculadora de Ganancias y Pérdidas con Apalancamiento</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Calcula tus ganancias o pérdidas exactas en operaciones de futuros y margen cripto antes de entrar al mercado. Sin registros ni muros de pago.</p>
@@ -184,11 +181,6 @@ export default function LeveragePnLPage() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicidad
-</div>
-</div>
 </div>
 </div>
   );

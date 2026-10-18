@@ -39,9 +39,6 @@ export default function PositionSizePage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Pubblicità</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 Crypto Calculadora de Dimensione della Posizione</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>
@@ -163,10 +160,6 @@ export default function PositionSizePage() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Pubblicità</div>
         </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>

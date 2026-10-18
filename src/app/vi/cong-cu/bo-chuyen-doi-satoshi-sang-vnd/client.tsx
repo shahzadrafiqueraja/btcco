@@ -53,10 +53,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-3xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>₿ Bộ Chuyển Đổi Satoshi sang VND</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Chuyển đổi tức thì giữa Satoshi, Bitcoin, USD và Việt Nam Đồng (VND) theo tỷ giá thời gian thực.</p>
@@ -140,12 +136,6 @@ export default function ToolClient() {
             );
           })}
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo
-</div>
-</div>
 </div>
 </div>
   );

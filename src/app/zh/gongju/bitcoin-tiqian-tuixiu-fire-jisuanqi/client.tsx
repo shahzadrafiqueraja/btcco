@@ -70,9 +70,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 比特币提前退休(FIRE)财务自由计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>结合传统FIRE运动的4%安全提取率与比特币长期复利模型，测算实现提前退休所需BTC储备。</p>
@@ -214,11 +211,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

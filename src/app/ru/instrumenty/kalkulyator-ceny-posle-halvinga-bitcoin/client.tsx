@@ -39,9 +39,6 @@ export default function HalvingPriceCalculatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Реклама</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Калькулятор Цены После Халвинга Bitcoin</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Оценка мультипликаторов роста курса через 6, 12 и 18 месяцев после предыдущих халвингов Bitcoin.</p>
@@ -159,11 +156,6 @@ export default function HalvingPriceCalculatorPage() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Реклама
-</div>
-</div>
 </div>
 </div>
   );

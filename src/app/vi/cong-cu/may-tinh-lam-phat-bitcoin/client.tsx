@@ -47,9 +47,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Máy Tính Lạm Phát & Sức Mua Bitcoin</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>So sánh mô hình giảm phát theo thuật toán của Bitcoin với sự suy giảm sức mua của các đồng tiền pháp định.</p>

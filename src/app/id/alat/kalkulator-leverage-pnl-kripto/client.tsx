@@ -44,9 +44,6 @@ export default function LeveragePnLPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚖️ Kalkulator Leverage & PnL Kripto</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Hitung potensi keuntungan, risiko kerugian maksimum, dan margin yang dibutuhkan untuk trading futures leverage 2x-100x.</p>
@@ -184,11 +181,6 @@ export default function LeveragePnLPage() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan
-</div>
-</div>
 </div>
 </div>
   );

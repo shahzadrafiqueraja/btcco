@@ -63,9 +63,6 @@ export default function AverageDownPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertisement</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Crypto Average Down Calculator</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Calculate your true cost basis across multiple crypto purchases. Find your break-even price and see your real P&L. Koinly charges $199/year for this — it&apos;s free here.</p>
@@ -244,10 +241,6 @@ export default function AverageDownPage() {
             </div>
           </div>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertisement</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>Crypto Average Down Calculator — Exact Cost Basis and Break-Even After Multiple Buys</h2>

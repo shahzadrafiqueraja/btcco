@@ -38,9 +38,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏢 暗号資産取引所手数料比較ツール</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>国内外の主要暗号資産取引所におけるMaker（指値）およびTaker（成行）手数料を瞬時に横断比較。</p>
@@ -140,11 +137,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク
-</div>
-</div>
 </div>
 </div>
   );

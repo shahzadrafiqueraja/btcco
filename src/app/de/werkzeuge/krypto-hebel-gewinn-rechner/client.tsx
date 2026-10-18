@@ -44,9 +44,6 @@ export default function LeveragePnLPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚡ Krypto Hebel Gewinn Rechner (P&amp;L)</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Berechnen Sie Ihren exakten Gewinn oder Verlust bei gehebelten Krypto-Futures und Margin-Trades vor dem Einstieg. Kostenlos und ohne Registrierung.</p>
@@ -183,10 +180,6 @@ export default function LeveragePnLPage() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
         </div>
       </div>
     </div>

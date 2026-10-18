@@ -53,10 +53,6 @@ export default function SatoshiConverterPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-3xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>₿ Konverter Satoshi ke Rupiah</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Konversi Satoshi ke Rupiah (IDR), USD, dan Bitcoin (BTC) secara instan dengan kurs live dan tabel unit.</p>
@@ -140,12 +136,6 @@ export default function SatoshiConverterPage() {
             );
           })}
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan
-</div>
-</div>
 </div>
 </div>
   );

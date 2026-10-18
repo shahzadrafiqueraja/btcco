@@ -54,10 +54,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⏰ Đếm Ngược Bitcoin Halving</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Đồng hồ đếm ngược trực tiếp đến đợt Bitcoin Halving lần thứ 5 vào năm 2028 với số khối còn lại và phần thưởng khối.</p>
@@ -137,12 +133,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo
-</div>
-</div>
 </div>
 </div>
   );

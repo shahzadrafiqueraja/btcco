@@ -63,9 +63,6 @@ export default function AverageDownPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicitate</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Calculați prețul mediu real de achiziție pentru mai multe tranzacții crypto. Aflați pragul de rentabilitate și vedeți profitul sau pierderea reală. 100% gratuit și fără înregistrare.</p>
@@ -244,10 +241,6 @@ export default function AverageDownPage() {
             </div>
           </div>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicitate</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>Calculator Scădere Preț Mediu Crypto — Cost Mediu Exact și Prag de Rentabilitate</h2>

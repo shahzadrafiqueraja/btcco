@@ -54,10 +54,6 @@ export default function HalvingCountdownPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Pubblicità</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⏰ Cuenta Regresiva Halving Bitcoin</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Live countdown to the next Bitcoin halving event — block 1,050,000 (~April 2028).</p>
@@ -137,12 +133,6 @@ export default function HalvingCountdownPage() {
             </table>
           </div>
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Pubblicità
-</div>
-</div>
 </div>
 </div>
   );

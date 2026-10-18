@@ -39,9 +39,6 @@ export default function StockToFlowPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicité</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 Bitcoin Stock-to-Flow (S2F) Calculator</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Calculer Bitcoin&apos;s fair value using the Stock-to-Flow model by PlanB. See historical accuracy and projected prices for each halving cycle.</p>
@@ -155,11 +152,6 @@ export default function StockToFlowPage() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Publicité
-</div>
-</div>
 </div>
 </div>
   );

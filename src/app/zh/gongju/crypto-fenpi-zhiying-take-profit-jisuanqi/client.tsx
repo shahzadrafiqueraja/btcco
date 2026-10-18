@@ -71,9 +71,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💰 加密货币分批止盈(Take Profit)目标规划计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>多阶梯阶梯式分批止盈(Ladder Exit)策略，精确测算各目标位执行后的加权平均出场价与累计兑现净收益。</p>
@@ -229,11 +226,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

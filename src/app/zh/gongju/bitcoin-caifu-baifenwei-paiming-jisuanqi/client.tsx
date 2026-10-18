@@ -40,9 +40,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Top Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>👑 比特币财富持币排名百分位计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>基于链上UTXO地址分布大数据，查询当前持币数量在全球所有比特币持有者中所处的财富百分位层级。</p>
@@ -154,9 +151,6 @@ export default function ToolClient() {
         </div>
 
         {/* Bottom Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         {/* Fun facts */}
         <div className="grid md:grid-cols-3 gap-4 mb-6">

@@ -58,9 +58,6 @@ export default function RainbowChartPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Annons</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🌈 Gráfico Arcoíris de Bitcoin</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>See where Bitcoin's current price sits on the Rainbow Chart price cycle model. Updated with live prices.</p>
 
@@ -130,11 +127,6 @@ export default function RainbowChartPage() {
             </div>
           </>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Annons
-</div>
-</div>
 </div>
 </div>
   );

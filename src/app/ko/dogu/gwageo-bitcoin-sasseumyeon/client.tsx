@@ -65,9 +65,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 과거에 비트코인을 샀더라면?</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>2010년부터 2024년까지 과거 특정 시점에 비트코인을 매수했을 경우 현재 보유 자산 가치와 누적 수익률을 시뮬레이션.</p>
@@ -213,10 +210,6 @@ export default function ToolClient() {
         </div>
 
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크
-</div>
-</div>
 </div>
 </div>
   );

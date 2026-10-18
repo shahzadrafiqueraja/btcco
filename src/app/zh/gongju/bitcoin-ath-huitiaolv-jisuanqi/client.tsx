@@ -53,9 +53,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏔️ 比特币历史最高点(ATH)回撤幅度计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>测算比特币自历史峰值(ATH)以来的最大回撤百分比(MDD)，以及重返历史巅峰所需反弹涨幅。</p>
 
@@ -162,11 +159,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

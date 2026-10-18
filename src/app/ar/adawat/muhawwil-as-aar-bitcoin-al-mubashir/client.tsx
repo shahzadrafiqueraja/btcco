@@ -17,11 +17,7 @@ const CURRENCIES: Currency[] = [
 ];
 
 function AdBanner({ position }: { position: 'top' | 'bottom' }) {
-  return (
-    <div style={{ background: 'var(--card)', border: '1px solid var(--card-border)', borderRadius: 8, padding: '12px 20px', textAlign: 'center', color: 'var(--muted)', fontSize: 13, margin: position === 'top' ? '0 0 24px' : '24px 0 0' }}>
-      <span>إعلان</span>
-    </div>
-  );
+  return null;
 }
 
 function fmtFiat(value: number, code: string): string {

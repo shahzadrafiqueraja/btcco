@@ -63,9 +63,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 암호화폐 물타기·평균단가 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>하락장에서 분할 추가 매수(물타기) 시 새로운 평균 매입 단가와 본전 회복 손익분기점을 정밀 계산.</p>
@@ -244,10 +241,6 @@ export default function ToolClient() {
             </div>
           </div>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>암호화폐 물타기 평단가 계산기 — 정확한 원가 및 손익분기점</h2>

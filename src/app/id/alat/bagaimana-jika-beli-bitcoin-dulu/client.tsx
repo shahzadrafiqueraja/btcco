@@ -65,9 +65,6 @@ export default function WhatIfPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 Bagaimana Jika Beli Bitcoin Dulu?</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Lihat berapa nilai investasi Rp 1 juta atau Vezi ce valoare ar avea astăzi o investiție istorică de 100 $ sau 1.000 $ în Bitcoin din 2010 până în prezent.00 pada Bitcoin jika dibeli antara tahun 2011 hingga 2024.</p>
@@ -213,10 +210,6 @@ export default function WhatIfPage() {
         </div>
 
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Iklan
-</div>
-</div>
 </div>
 </div>
   );

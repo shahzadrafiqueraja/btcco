@@ -39,9 +39,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🐻 比特币熊市底部预测计算器</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>复盘历史4年周期的最大跌幅(-84%、-77%等)，根据周期顶点推算潜在周期筑底强支撑区间。</p>

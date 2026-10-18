@@ -54,9 +54,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🥩 暗号資産ステーキング利回り（APY/APR）計算機</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>単利（APR）と複利（APY）、再投資頻度、バリデータ手数料を反映した実質ステーキング報酬を試算。</p>
@@ -196,9 +193,6 @@ export default function ToolClient() {
         </div>
 
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>Crypto Staking Calculator — How Much Can You Earn Staking ETH, ADA, SOL &amp; More?</h2>

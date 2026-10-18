@@ -65,9 +65,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 如果当初买了比特币历史收益测算</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>模拟从2010年至今任何历史时间点买入比特币至今的投资回报率、累计增值倍数与当前资产价值。</p>
@@ -213,10 +210,6 @@ export default function ToolClient() {
         </div>
 
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>赞助广告
-</div>
-</div>
 </div>
 </div>
   );

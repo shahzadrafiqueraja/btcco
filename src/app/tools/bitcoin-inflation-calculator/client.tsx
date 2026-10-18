@@ -47,9 +47,6 @@ export default function InflationCalculatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertisement</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Bitcoin vs Inflation Calculator</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Compare Bitcoin's purchasing power against US Dollar inflation (CPI). See exactly how much buying power the dollar has lost vs how BTC has performed.</p>
@@ -186,10 +183,6 @@ export default function InflationCalculatorPage() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertisement</div>
         </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>

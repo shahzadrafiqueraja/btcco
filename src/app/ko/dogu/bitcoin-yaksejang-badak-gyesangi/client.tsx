@@ -39,9 +39,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🐻 비트코인 하락장·바닥가 예측 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>과거 4년 주기 사이클의 역사적 최대 하락폭(-84%, -77% 등)을 분석하여 잠재적 바닥 지지선 예측.</p>

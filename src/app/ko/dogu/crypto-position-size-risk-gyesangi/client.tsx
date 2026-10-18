@@ -39,9 +39,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📐 암호화폐 포지션 규모 및 리스크 관리 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>총 자본 대비 허용 위험 비율(1~2%)과 손절 라인(Stop Loss)에 기반한 최적의 포지션 진입 크기 산출.</p>
@@ -161,10 +158,6 @@ export default function ToolClient() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
         </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>

@@ -49,9 +49,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💎 비트코인 백만장자(10억 클럽) 달성 계산기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>미래 목표 가격(1억, 5억, 10억, 100만 달러 등) 도달 시 순자산 100만 달러를 달성하는 데 필요한 BTC 수량 역산.</p>
@@ -201,10 +198,6 @@ export default function ToolClient() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
         </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>

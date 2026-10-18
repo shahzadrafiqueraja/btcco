@@ -54,10 +54,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⏰ 비트코인 반감기 카운트다운</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>2028년 제5차 비트코인 반감기까지의 잔여 일수, 실시간 블록 높이, 채굴 보상 감소(3.125→1.5625 BTC) 실시간 타이머.</p>
@@ -137,12 +133,6 @@ export default function ToolClient() {
             </table>
           </div>
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크
-</div>
-</div>
 </div>
 </div>
   );

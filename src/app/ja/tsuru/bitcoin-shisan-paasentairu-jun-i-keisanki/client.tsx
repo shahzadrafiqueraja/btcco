@@ -40,9 +40,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Top Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>👑 ビットコイン資産階層・保有順位計算機</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>オンチェーンデータに基づき、あなたのBTC保有量が世界中の全ビットコインホルダーの中で上位何%に位置するかを判定。</p>
@@ -154,9 +151,6 @@ export default function ToolClient() {
         </div>
 
         {/* Bottom Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         {/* Fun facts */}
         <div className="grid md:grid-cols-3 gap-4 mb-6">

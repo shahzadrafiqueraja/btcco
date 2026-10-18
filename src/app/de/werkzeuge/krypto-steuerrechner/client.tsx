@@ -55,9 +55,6 @@ export default function CryptoTaxEstimatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🧾 Krypto Steuerrechner</h1>
         <p className="mb-2" style={{ color: "var(--muted)" }}>
           Berechnen Sie Ihre Krypto-Kapitalertragsteuer schnell und kostenlos. Beachten Sie die 1-Jahres-Haltefrist in Deutschland (nach 1 Jahr steuerfrei).
@@ -197,10 +194,6 @@ export default function CryptoTaxEstimatorPage() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
         </div>
       </div>
     </div>

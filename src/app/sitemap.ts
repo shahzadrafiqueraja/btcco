@@ -58,6 +58,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.5,
   });
 
+  // Educational Guides
+  entries.push({
+    url: `${BASE}/guides`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.9,
+  });
+
+  const guideSlugs = [
+    "bitcoin-dca-strategy-guide",
+    "crypto-capital-gains-tax-guide",
+    "understanding-crypto-liquidation-leverage",
+    "bitcoin-halving-cycles-and-price-impact",
+    "crypto-position-sizing-risk-management",
+    "bitcoin-mining-profitability-explained",
+  ];
+
+  for (const slug of guideSlugs) {
+    entries.push({
+      url: `${BASE}/guides/${slug}`,
+      lastModified: now,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    });
+  }
+
   // Spanish Core pages
   entries.push({
     url: `${BASE}/es`,

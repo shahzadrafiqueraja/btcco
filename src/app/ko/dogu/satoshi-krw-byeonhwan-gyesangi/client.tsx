@@ -53,10 +53,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-3xl mx-auto px-4 py-8">
-        {/* Ad Top */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>₿ 사토시·원화(KRW) 변환기</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>사토시(Satoshi), 비트코인(BTC), 원화(KRW), 미국 달러(USD)를 실시간 시장 환율로 상호 즉시 변환.</p>
@@ -140,12 +136,6 @@ export default function ToolClient() {
             );
           })}
         </div>
-
-        {/* Ad Bottom */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>스폰서 링크
-</div>
-</div>
 </div>
 </div>
   );

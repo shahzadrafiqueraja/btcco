@@ -63,9 +63,6 @@ export default function ToolClient() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 暗号資産ナンピン・平均取得単価計算機</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>下落相場での追加購入（ナンピン買い）による新平均取得価格と損益分岐点（ブレイクイーブン）を正確に試算。</p>
@@ -244,10 +241,6 @@ export default function ToolClient() {
             </div>
           </div>
         )}
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <div className="rounded-xl p-6 mb-6" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <h2 className="text-xl font-bold mb-1" style={{ color: "var(--foreground)" }}>暗号資産 難平（ナンピン）平均取得単価計算機 — 正確な簿価と損益分岐点</h2>

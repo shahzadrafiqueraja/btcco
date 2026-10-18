@@ -65,9 +65,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 もしも過去にビットコインを買っていたら？</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>2011年〜2024年の過去の任意の時期にビットコインを購入していた場合の現在の保有資産価値と驚異的なリターンを検証。</p>
@@ -213,10 +210,6 @@ export default function ToolClient() {
         </div>
 
         {/* Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>スポンサーリンク
-</div>
-</div>
 </div>
 </div>
   );

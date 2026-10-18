@@ -53,9 +53,6 @@ export default function BitcoinATHCalculatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertentie</div>
-        </div>
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏆 Calculadora de Máximo Histórico (ATH)</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Calcula el valor de tu inversión en cada Máximo Histórico (ATH) y en proyecciones futuras de ciclo.</p>
 
@@ -162,11 +159,6 @@ export default function BitcoinATHCalculatorPage() {
             </table>
           </div>
         </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Advertentie
-</div>
-</div>
 </div>
 </div>
   );

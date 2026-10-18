@@ -40,9 +40,6 @@ export default function ToolClient() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Top Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>👑 Máy Tính Thứ Hạng Giàu Có Bitcoin (Percentile)</h1>
         <p className="mb-6" style={{ color: "var(--muted)" }}>Nhập số lượng coin của bạn để khám phá thứ hạng của bạn trong cộng đồng sở hữu Bitcoin toàn cầu theo dữ liệu on-chain.</p>
@@ -154,9 +151,6 @@ export default function ToolClient() {
         </div>
 
         {/* Bottom Ad */}
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Quảng Cáo</div>
-        </div>
 
         {/* Fun facts */}
         <div className="grid md:grid-cols-3 gap-4 mb-6">

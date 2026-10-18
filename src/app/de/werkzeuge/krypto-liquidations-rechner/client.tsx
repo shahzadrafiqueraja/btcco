@@ -46,9 +46,6 @@ export default function LiquidationCalculatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
-        </div>
 
         <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💧 Krypto Liquidationsrechner</h1>
         <p className="mb-2" style={{ color: "var(--muted)" }}>Berechnen Sie Ihren exakten Liquidationspreis bei Krypto-Futures und gehebeltem Trading vor dem Trade. Unerlässlich für solides Risikomanagement.</p>
@@ -205,10 +202,6 @@ export default function LiquidationCalculatorPage() {
               </tbody>
             </table>
           </div>
-        </div>
-
-        <div className="mb-6 flex justify-center">
-          <div className="w-full h-16 rounded flex items-center justify-center text-xs" style={{ background: "var(--card)", border: "1px dashed var(--card-border)", color: "var(--muted)" }}>Werbung</div>
         </div>
       </div>
     </div>
