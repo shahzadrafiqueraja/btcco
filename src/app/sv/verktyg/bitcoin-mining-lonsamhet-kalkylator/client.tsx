@@ -117,10 +117,8 @@ export default function MiningProfitabilityCalculatorPage() {
     <div style={{ maxWidth: 900, margin: '0 auto', padding: '24px 16px', color: 'var(--foreground)', fontFamily: 'system-ui, sans-serif' }}>
       <AdBanner position="top" />
 
-      <h1 style={{ fontSize: 28, fontWeight: 700, marginBottom: 6 }}>&#9935; Calculadora de Rentabilidad de Minería de Bitcoin</h1>
-      <p style={{ color: 'var(--muted)', fontSize: 15, marginBottom: 24 }}>
-        Calcula tus beneficios reales de minería de Bitcoin en tiempo real con cotización en vivo, dificultad actual ({DIFFICULTY_LABEL}) y recompensa por bloque ({BLOCK_REWARD} BTC).
-      </p>
+      <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⛏️ Bitcoin Mining Lönsamhet Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Beräkna daglig och månatlig nettovinst från ASIC-mining baserat på hashrate och elkostnad (kr/kWh).</p>
 
       {/* Live Price Banner */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: 'var(--card)', border: '1px solid var(--card-border)', borderRadius: 8, padding: '12px 16px', marginBottom: 24 }}>

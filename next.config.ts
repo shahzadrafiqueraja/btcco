@@ -29,6 +29,52 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Legacy WordPress URLs from expired domain cleanup
+      {
+        source: "/about-us",
+        destination: "/about",
+        permanent: true,
+      },
+      {
+        source: "/how-to-compare-auto-insurance",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/top-7-accredited-online-degrees-that-pay-well",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/is-an-online-degree-worth",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/category/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/tag/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/wp-content/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/wp-admin/:path*",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/wp-login.php",
+        destination: "/",
+        permanent: true,
+      },
       {
         source: "/:lang(en|ur|hi)",
         destination: "/",

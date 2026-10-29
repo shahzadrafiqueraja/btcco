@@ -40,8 +40,8 @@ export default function BearMarketPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🐻 Calculadora de Mercado Bajista de Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>¿Hasta dónde podría caer Bitcoin en el próximo mercado bajista? Simula suelos potenciales basados en correcciones históricas de ciclo y evalúa el impacto en tu cartera.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🐻 Calculateur Marché Baissier Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Analysez les baisses historiques et identifiez les zones idéales d'accumulation en bear market.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

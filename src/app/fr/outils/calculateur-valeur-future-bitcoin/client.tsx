@@ -45,10 +45,8 @@ export default function BitcoinFutureValuePage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 Calculadora de Wert Futuro de Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Project the future value of your Bitcoin holdings at any target price. Plan your financial goals with precision.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🚀 Calculateur Valeur Future Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Projetez la valeur future de vos Bitcoins selon vos objectifs de prix et achats futurs.</p>
 
         <div className="flex items-center gap-2 mb-6 p-3 rounded-lg" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <div className="w-2 h-2 rounded-full animate-pulse" style={{ background: "var(--success)" }} />

@@ -40,10 +40,8 @@ export default function BTCATMFeeCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏧 Calculadora de Commissioni Cajeros Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Bitcoin ATMs charge notoriously high fees — often 10-20%. Calcola exactly how much Bitcoin you get, how much you lose to fees, and how much cheaper a regular exchange would be.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏧 Calcolatore Commissioni Bancomat Bitcoin (ATM)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Confronta i costi reali e gli spread occulti dei bancomat fisici di Bitcoin rispetto all'acquisto su exchange.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

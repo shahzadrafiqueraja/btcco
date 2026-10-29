@@ -40,8 +40,8 @@ export default function HalvingPriceCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⏳ Calculadora de Precios Post-Halving de Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Históricamente, cada halving de Bitcoin ha desencadenado un ciclo alcista de precios. Simula proyecciones de precio post-halving basadas en múltiplos históricos.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Bitcoin-Halving-Preis-Rechner</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Projiziere Kurspotenziale nach dem nächsten Halving basierend auf Zyklen.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

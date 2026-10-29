@@ -53,8 +53,8 @@ export default function BitcoinATHCalculatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏆 Calculadora de Máximo Histórico (ATH)</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcula el valor de tu inversión en cada Máximo Histórico (ATH) y en proyecciones futuras de ciclo.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏔️ Calcolatore Massimo Storico (ATH) Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Misura la distanza dal record storico di Bitcoin e calcola la percentuale di rialzo necessaria per recuperarlo.</p>
 
         {/* Current ATH banner */}
         <div className="rounded-xl p-4 mb-6 flex items-center gap-4" style={{ background: "rgba(247,147,26,0.08)", border: "1px solid rgba(247,147,26,0.3)" }}>

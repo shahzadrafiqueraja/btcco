@@ -45,8 +45,8 @@ export default function LeveragePnLPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚡ Calculadora de Vinsts y Förlusts con Hävstång (Leverage)</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcula tus ganancias o pérdidas exactas en operaciones de futuros y margen cripto antes de entrar al mercado. Sin registros ni muros de pago.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚖️ Krypto Hävstång & PnL Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Simulera hävstångshandel från 2x till 100x med marginalkrav, ROE-procent och finansieringsräntor.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

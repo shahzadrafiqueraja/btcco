@@ -51,8 +51,8 @@ export default function LiquidationCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💧 Calculadora de Liquidación Cripto</h1>
-        <p className="mb-2" style={{ color: "var(--muted)" }}>Calcula tu precio exacto de liquidación en futuros y margen antes de abrir una operación. Herramienta esencial de gestión de riesgo.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💥 Kripto Tasfiye (Likidasyon) Fiyatı Hesaplama</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Binance, Bybit ve Türk borsalarında kaldıraçlı Long ve Short vadeli işlemleriniz için tam likidasyon fiyatını bulun.</p>
         <div className="mb-6 inline-flex items-center gap-2 text-xs px-3 py-1 rounded-full" style={{ background: "rgba(248,81,73,0.1)", color: "var(--danger)", border: "1px solid rgba(248,81,73,0.3)" }}>
           ⚠️ Futures trading is extremely risky. Most retail traders lose money.
         </div>

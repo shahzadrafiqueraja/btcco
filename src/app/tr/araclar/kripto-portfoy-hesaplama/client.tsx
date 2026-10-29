@@ -87,10 +87,8 @@ export default function CryptoPortfolioCalculatorPage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💼 Calculadora de Cartera Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Hesapla the total value of your multi-coin crypto portfolio with live prices. Add any coin, get instant totals.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💼 Kripto Portföy Takip Hesaplama</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Cüzdanınızı bağlamadan varlık dağılımınızı, toplam portföy değerinizi ve gerçekleşmemiş kâr/zararınızı takip edin.</p>
 
         {/* Controls */}
         <div className="flex flex-wrap gap-3 mb-6 items-center">

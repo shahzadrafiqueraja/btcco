@@ -45,8 +45,8 @@ export default function LeveragePnLPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚡ Calculadora de Winsts y Verliess con Hefboomwerking (Leverage)</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcula tus ganancias o pérdidas exactas en operaciones de futuros y margen cripto antes de entrar al mercado. Sin registros ni muros de pago.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>⚖️ Crypto Hefboom PnL Calculator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Simuleer hefboomposities van 2x tot 100x op crypto futures, inclusief funding fees en rendement op eigen vermogen (ROE).</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

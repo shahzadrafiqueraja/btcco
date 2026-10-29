@@ -55,10 +55,8 @@ export default function CryptoTaxEstimatorPage() {
   return (
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🧾 Calculadora de Impuestos Criptomonedas</h1>
-        <p className="mb-2" style={{ color: "var(--muted)" }}>
-          Estimate your cryptocurrency capital gains tax — completely free. Tools like Koinly charge $199/year for this. We don&apos;t.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🧾 Kalkulator Podatku od Kryptowalut (PIT-38)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Oszacuj podatek dochodowy od zysków kapitałowych z kryptowalut w Polsce (stawka 19% PIT-38 i koszty uzyskania przychodu).</p>
         {btcPrice && (
           <div className="mb-4 flex items-center gap-2 text-sm">
             <span className="w-2 h-2 rounded-full animate-pulse" style={{ background: "var(--success)" }} />

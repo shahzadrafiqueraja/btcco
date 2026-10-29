@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calculez votre coût de base réel sur plusieurs achats de crypto. Trouvez votre seuil de rentabilité et visualisez vos gains et pertes réels. 100% gratuit et sans inscription.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculateur Moyenne à la Baisse Crypto</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Calculez votre prix de revient moyen et seuil de rentabilité après rachats en baisse.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

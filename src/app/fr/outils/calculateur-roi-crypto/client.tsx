@@ -52,10 +52,8 @@ export default function CryptoROICalculatorPage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📈 Calculadora ROI Criptomonedas</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Calculer your Return on Investment for any cryptocurrency. See your exact ROI %, multiple, and profit/loss.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📈 Calculateur ROI Crypto</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Calculez votre retour sur investissement (ROI) et multiple sur n'importe quel trade.</p>
 
         {liveBtcPrice && (
           <div className="mb-4 flex items-center gap-2">

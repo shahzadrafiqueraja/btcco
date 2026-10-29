@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Oblicz rzeczywisty średni koszt zakupu przy wielu transakcjach krypto. Znajdź próg rentowności i sprawdź swój realny zysk lub stratę. 100% za darmo i bez rejestracji.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Kalkulator Uśredniania Ceny (Break-Even)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Oblicz nową średnią cenę zakupu po dokupieniu na spadkach (Average Down) i wyznacz poziom wyjścia na zero.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

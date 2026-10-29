@@ -40,10 +40,8 @@ export default function PositionSizePage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 Crypto Calculadora de Dimensione della Posizione</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Calcola the exact position size for any crypto trade based on your account balance and risk tolerance. This is a TradingView Pro feature — free here.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📐 Calcolatore Dimensione Posizione Crypto</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Determina la grandezza ideale dell'ordine in base al capitale disponibile, rischio massimo dell'1-2% e stop loss.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

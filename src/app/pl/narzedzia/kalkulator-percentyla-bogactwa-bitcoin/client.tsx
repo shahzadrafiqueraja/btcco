@@ -41,8 +41,8 @@ export default function WealthPercentilePage() {
       <div className="max-w-4xl mx-auto px-4 py-8">
         {/* Top Ad */}
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏆 Calculadora de Percentil de Riqueza en Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Find out how rare your Bitcoin holdings are. See where you rank among all global Bitcoin holders — and how close you are to the next tier.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>👑 Kalkulator Percentyla Bogactwa Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Sprawdź, w którym globalnym percentylu posiadaczy Bitcoina znajduje się saldo Twojego portfela on-chain.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Input */}

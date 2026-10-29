@@ -72,10 +72,8 @@ export default function ProfitTargetPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💰 Crypto Calculadora de Objetivo de Zysk</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          What price does Bitcoin need to reach to hit your profit goal? Enter your investment, choose your target — get the exact BTC price needed. Free reverse profit calculator.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💰 Kalkulator Celu Zysku (Take Profit)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Ustalaj schodkowe zlecenia realizacji zysków (Scale-Out Take Profit) i obliczaj stosunek zysku do ryzyka.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

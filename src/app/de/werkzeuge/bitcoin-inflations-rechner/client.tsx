@@ -48,8 +48,8 @@ export default function InflationCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora de Bitcoin vs Inflación</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Vergleichen Sie die Kaufkraft von Bitcoin mit der US-Dollar-Inflation (VPI). Sehen Sie, wie viel Kaufkraft der Dollar verloren hat und wie sich BTC im Vergleich entwickelt hat.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Bitcoin-Inflationsrechner</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Vergleiche die sinkende Bitcoin-Inflationsrate mit dem Kaufkraftverlust des Euro.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

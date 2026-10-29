@@ -50,10 +50,8 @@ export default function MillionaireCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💎 Calculadora de Millonario en Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          How much Bitcoin do you need to become a millionaire? Hesapla exactly how many BTC you need at any target price. See how close you already are.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💎 Bitcoin Milyoneri Hesaplama</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Gelecekte 1 milyon TL veya 1 milyon Dolar değerinde servete ulaşmak için bugün kaç Bitcoin biriktirmelisiniz?</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

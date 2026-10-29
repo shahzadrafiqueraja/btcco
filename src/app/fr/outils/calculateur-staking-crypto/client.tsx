@@ -55,8 +55,8 @@ export default function StakingCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🏦 Calculadora de Staking Criptomonedas</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calculer compound staking rewards for any cryptocurrency. See exactly how much passive income your crypto generates. No sign-up needed.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🥩 Calculateur de Staking Crypto</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Calculez vos rendements de staking annuels et composés sur vos actifs crypto.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

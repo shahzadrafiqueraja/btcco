@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Bereken je werkelijke gemiddelde aankoopprijs over meerdere crypto-aankopen. Vind je break-even prijs en bekijk je werkelijke winst en verlies. 100% gratis en zonder registratie.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Crypto Gemiddelde Aankoopprijs (Break-Even)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Bereken je nieuwe gemiddelde aankoopprijs na bijkopen op lagere niveaus en ontdek je break-even punt.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

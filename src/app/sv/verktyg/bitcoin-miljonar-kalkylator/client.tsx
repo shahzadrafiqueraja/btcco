@@ -50,10 +50,8 @@ export default function MillionaireCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💎 Calculadora de Millonario en Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          How much Bitcoin do you need to become a millionaire? Beräkna exactly how many BTC you need at any target price. See how close you already are.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💎 Bitcoin Miljonär Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Räkna ut hur många Bitcoin du behöver ackumulera för att nå 1 miljon kronor eller 1 miljon dollar.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

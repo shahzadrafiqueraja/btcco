@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getT, type Lang } from "@/lib/i18n";
 import { getBTCPrice } from "@/lib/crypto";
 import { tools, toolContent } from "@/lib/tools";
@@ -142,6 +143,12 @@ export default async function HomePage() {
             >
               BTC Profit Calculator →
             </a>
+            <Link
+              href="/guides"
+              className="rounded-lg border border-[var(--card-border)] bg-[var(--card)] px-6 py-3 font-semibold text-[var(--foreground)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+            >
+              Educational Guides 📚
+            </Link>
           </div>
         </div>
       </section>
@@ -168,7 +175,7 @@ export default async function HomePage() {
       </div>
 
       {/* ── Tools Grid ───────────────────────────────────────── */}
-      <section id="tools" className="mx-auto w-full max-w-7xl px-4 pb-20 pt-4">
+      <section id="tools" className="mx-auto w-full max-w-7xl px-4 pb-12 pt-4">
         <div className="mb-8 flex items-center justify-between gap-4">
           <h2 className="text-2xl font-bold text-[var(--foreground)]">
             {t.home.tools_heading}
@@ -179,6 +186,112 @@ export default async function HomePage() {
         </div>
 
         <ToolsGrid tools={tools} toolContent={toolContent} lang={lang} t={t} />
+      </section>
+
+      {/* ── Featured Educational Guides ─────────────────────────────── */}
+      <section className="mx-auto w-full max-w-7xl px-4 pb-20 pt-4 border-t border-[var(--card-border)]">
+        <div className="mb-8 mt-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span
+              className="text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider inline-block mb-2"
+              style={{ background: "rgba(247,147,26,0.12)", color: "var(--accent)" }}
+            >
+              Editorial &amp; Quantitative Research
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[var(--foreground)]">
+              Featured Crypto &amp; Bitcoin Guides
+            </h2>
+            <p className="mt-2 text-sm text-[var(--muted)] max-w-2xl">
+              Original mathematical breakdowns, taxation models, risk management frameworks, and miner economics authored by crypto analysts.
+            </p>
+          </div>
+          <Link
+            href="/guides"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-[var(--accent)] hover:underline"
+          >
+            Explore all guides →
+          </Link>
+        </div>
+
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            {
+              slug: "bitcoin-dca-strategy-guide",
+              title: "Bitcoin Dollar-Cost Averaging (DCA): Mathematical Proof & Lump Sum Comparison",
+              category: "Investment Strategy",
+              time: "8 min read",
+              desc: "Complete mathematical breakdown of DCA variance reduction, harmonic mean advantage, and historical cycle returns.",
+              icon: "📈",
+            },
+            {
+              slug: "crypto-capital-gains-tax-guide",
+              title: "Crypto Capital Gains Tax Guide: Calculation Methods, Brackets & Optimization",
+              category: "Tax & Compliance",
+              time: "10 min read",
+              desc: "Comprehensive guide to FIFO, LIFO, and HIFO accounting, taxable crypto transactions, brackets, and tax-loss harvesting.",
+              icon: "⚖️",
+            },
+            {
+              slug: "understanding-crypto-liquidation-leverage",
+              title: "Understanding Crypto Liquidation: Maintenance Margin & Leverage Mechanics",
+              category: "Trading & Derivatives",
+              time: "9 min read",
+              desc: "The exact formulas exchange matching engines use to compute liquidation prices. Isolated vs. cross margin MMR math.",
+              icon: "⚡",
+            },
+            {
+              slug: "bitcoin-halving-cycles-and-price-impact",
+              title: "Bitcoin Halving Cycles: Historical Price Impact, Miner Economics & S2F Dynamics",
+              category: "Macro Economics",
+              time: "11 min read",
+              desc: "In-depth quantitative review of the 2012, 2016, 2020, and 2024 halvings, hash ribbons, and supply shock models.",
+              icon: "⏳",
+            },
+            {
+              slug: "crypto-position-sizing-risk-management",
+              title: "Crypto Position Sizing: The 1% Risk Rule & Capital Preservation Math",
+              category: "Risk Management",
+              time: "9 min read",
+              desc: "How professional quantitative traders calculate position sizes using stop-loss distance and drawdown asymmetry recovery.",
+              icon: "🛡️",
+            },
+            {
+              slug: "bitcoin-mining-profitability-explained",
+              title: "Bitcoin Mining Profitability Explained: Hashrate, Difficulty Math & Power Tariffs",
+              category: "Mining Economics",
+              time: "10 min read",
+              desc: "Understand terahash per second (TH/s), ASIC joules per terahash (J/TH) efficiency, and electricity breakeven thresholds.",
+              icon: "⛏️",
+            },
+          ].map((g) => (
+            <Link
+              key={g.slug}
+              href={`/guides/${g.slug}`}
+              className="group flex flex-col justify-between rounded-xl border border-[var(--card-border)] bg-[var(--card)] p-6 transition-all hover:border-[var(--accent)] hover:shadow-lg"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="text-2xl">{g.icon}</span>
+                  <span className="text-xs px-2.5 py-1 rounded-md font-medium" style={{ background: "rgba(255,255,255,0.05)", color: "var(--muted)" }}>
+                    {g.category}
+                  </span>
+                </div>
+                <h3 className="font-bold text-base leading-snug group-hover:text-[var(--accent)] transition-colors mb-2 text-[var(--foreground)]">
+                  {g.title}
+                </h3>
+                <p className="text-xs text-[var(--muted)] leading-relaxed line-clamp-3">
+                  {g.desc}
+                </p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted)]">
+                <span>⏱️ {g.time}</span>
+                <span className="font-semibold text-[var(--accent)] group-hover:translate-x-1 transition-transform">
+                  Read Guide →
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
       </section>
     </div>
   );

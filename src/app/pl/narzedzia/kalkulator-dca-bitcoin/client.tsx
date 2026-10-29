@@ -221,10 +221,8 @@ export default function BitcoinDCACalculatorPage() {
       <div className="max-w-5xl mx-auto px-4 py-8">
         <div className="mb-8 flex justify-center"><AdBanner slot="top" /></div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📈 Calculadora DCA Bitcoin</h1>
-        <p className="mb-4" style={{ color: "var(--muted)" }}>
-          Rendimiento real de tu estrategia DCA utilizando <strong style={{ color: "var(--foreground)" }}>precios históricos oficiales de Binance</strong> (sin simulaciones inventadas). Compara DCA contra inversión única, analiza el gráfico interactivo y exporta tus compras en CSV.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📅 Kalkulator DCA Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Symuluj regularne zakupy Bitcoina (Dollar Cost Averaging) z oficjalnymi danymi historycznymi Binance.</p>
 
         {/* Presets */}
         <div className="mb-5">

@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcola il tuo vero prezzo medio di carico su più acquisti crypto. Trova il prezzo di pareggio e visualizza il tuo P&L reale. 100% gratuito e senza registrazione.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calcolatore Prezzo Medio di Carico (PMC Crypto)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcola il tuo nuovo prezzo medio ponderato dopo acquisti al ribasso e scopri il livello di pareggio (Break-Even).</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

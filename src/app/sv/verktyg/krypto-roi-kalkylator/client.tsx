@@ -52,10 +52,8 @@ export default function CryptoROICalculatorPage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📈 Calculadora ROI Criptomonedas</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Beräkna your Return on Investment for any cryptocurrency. See your exact ROI %, multiple, and profit/loss.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📈 Krypto ROI Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Beräkna din avkastning på investeringen (ROI), vinstmultipel (t.ex. 2x, 5x, 10x) och nettovinst efter avgifter.</p>
 
         {liveBtcPrice && (
           <div className="mb-4 flex items-center gap-2">

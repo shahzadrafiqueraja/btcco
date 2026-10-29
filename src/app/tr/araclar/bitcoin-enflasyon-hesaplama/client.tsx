@@ -48,8 +48,8 @@ export default function InflationCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora de Bitcoin vs Inflación</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Bitcoin'in satın alma gücünü ABD Doları enflasyonu (TÜFE/CPI) ile karşılaştırın. Doların ne kadar satın alma gücü kaybettiğini ve BTC'nin performansını görün.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Bitcoin Enflasyon Hesaplama</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Bitcoin'in matematiksel olarak azalan arz enflasyonunu Türk Lirası ve Dolar'ın alım gücü kaybıyla kıyaslayın.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

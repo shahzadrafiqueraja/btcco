@@ -71,8 +71,8 @@ export default function RetirementCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 Calculadora de Jubilación con Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Plan your Bitcoin retirement strategy. Beräkna how much BTC you could accumulate by retirement and what your monthly passive income could be.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🎯 Bitcoin Pension & FIRE Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Planera din ekonomiska frihet och tidiga pensionering (FIRE) med Bitcoin och säker uttagsränta (SWR).</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}

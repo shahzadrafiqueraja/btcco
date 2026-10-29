@@ -45,10 +45,8 @@ export default function BitcoinFutureValuePage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🔮 Calculadora de Valor Futuro de Bitcoin</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Project the future value of your Bitcoin holdings at any target price. Plan your financial goals with precision.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>🚀 Calculator Valoare Viitoare Bitcoin</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Estimează valoarea viitoare a portofoliului tău dacă Bitcoin atinge 200.000 $, 500.000 $ sau 1 milion USD.</p>
 
         <div className="flex items-center gap-2 mb-6 p-3 rounded-lg" style={{ background: "var(--card)", border: "1px solid var(--card-border)" }}>
           <div className="w-2 h-2 rounded-full animate-pulse" style={{ background: "var(--success)" }} />

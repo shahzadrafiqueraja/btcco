@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Beräkna ditt verkliga genomsnittliga inköpspris över flera kryptoköp. Hitta ditt nollresultat (break-even) och se din faktiska vinst/förlust. 100% gratis och utan registrering.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Krypto Snitta Ner (Average Down) Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Beräkna ditt nya genomsnittliga inköpspris och break-even-kurs när du köper mer i nedgångar.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

@@ -87,10 +87,8 @@ export default function CryptoPortfolioCalculatorPage() {
           </div>
         </div>
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💼 Calculadora de Cartera Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>
-          Berekenen the total value of your multi-coin crypto portfolio with live prices. Add any coin, get instant totals.
-        </p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>💼 Crypto Portfolio Calculator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Volg je totale portfoliowaarde, allocatiepercentages en niet-gerealiseerde winst/verlies zonder wallet te koppelen.</p>
 
         {/* Controls */}
         <div className="flex flex-wrap gap-3 mb-6 items-center">

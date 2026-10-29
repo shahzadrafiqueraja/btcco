@@ -64,8 +64,8 @@ export default function AverageDownPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora Promediar a la Baja Cripto</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcule seu custo médio real em várias compras de cripto. Encontre seu preço de equilíbrio e acompanhe seu lucro ou prejuízo real. 100% gratuito e sem cadastro.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora de Preço Médio (DCA em Queda)</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Calcule seu novo preço médio ponderado (preço de equilíbrio) após recompras na queda.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Purchases input */}

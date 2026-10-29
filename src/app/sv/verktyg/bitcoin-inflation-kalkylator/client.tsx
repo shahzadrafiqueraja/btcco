@@ -48,8 +48,8 @@ export default function InflationCalculatorPage() {
     <div className="min-h-screen" style={{ background: "var(--background)" }}>
       <div className="max-w-4xl mx-auto px-4 py-8">
 
-        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Calculadora de Bitcoin vs Inflación</h1>
-        <p className="mb-6" style={{ color: "var(--muted)" }}>Jämför Bitcoins köpkraft mot den amerikanska dollarns inflation (KPI/CPI). Se exakt hur mycket köpkraft dollarn har förlorat jämfört med Bitcoins utveckling.</p>
+        <h1 className="text-3xl font-bold mb-2" style={{ color: "var(--foreground)" }}>📉 Bitcoin Inflation Kalkylator</h1>
+        <p className="mb-6" style={{ color: "var(--muted)" }}>Jämför Bitcoins matematiskt avtagande utbudsinflation med traditionella fiatvalutors köpkraftsförlust.</p>
 
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {/* Inputs */}
