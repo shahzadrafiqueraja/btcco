@@ -15,15 +15,12 @@ process.env.NODE_OPTIONS = (process.env.NODE_OPTIONS || '') + ' --max-old-space-
 execSync('npx next build --webpack', { stdio: 'inherit' });
 
 // Ensure both 'dist' and 'out' exist for Cloudflare Pages and static hosting compatibility
-const hasDist = fs.existsSync('dist');
-const hasOut = fs.existsSync('out');
-
-if (hasDist && !hasOut) {
-  console.log('Syncing dist/ -> out/ for compatibility...');
-  fs.cpSync('dist', 'out', { recursive: true });
-} else if (hasOut && !hasDist) {
+if (fs.existsSync('out')) {
   console.log('Syncing out/ -> dist/ for Cloudflare Pages...');
   fs.cpSync('out', 'dist', { recursive: true });
+} else if (fs.existsSync('dist')) {
+  console.log('Syncing dist/ -> out/ for compatibility...');
+  fs.cpSync('dist', 'out', { recursive: true });
 }
 
 // Copy Cloudflare-specific files (_redirects, _headers) to both output directories
