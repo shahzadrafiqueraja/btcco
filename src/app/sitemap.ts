@@ -2,6 +2,8 @@ import { MetadataRoute } from "next";
 import { tools } from "@/lib/tools";
 import { SLUG_MAP } from "@/lib/slug-map";
 
+export const dynamic = "force-static";
+
 const BASE = "https://btcco.online";
 
 export default function sitemap(): MetadataRoute.Sitemap {
