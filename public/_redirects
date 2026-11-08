@@ -1,0 +1,18 @@
+# Legacy WordPress URLs and expired domain redirects
+/about-us /about 301
+/how-to-compare-auto-insurance / 301
+/top-7-accredited-online-degrees-that-pay-well / 301
+/is-an-online-degree-worth / 301
+/category/* / 301
+/tag/* / 301
+/wp-content/* / 301
+/wp-admin/* / 301
+/wp-login.php / 301
+
+# Language prefixes to root / path
+/en / 301
+/ur / 301
+/hi / 301
+/en/* /:splat 301
+/ur/* /:splat 301
+/hi/* /:splat 301
